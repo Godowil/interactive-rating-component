@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+:root{
+    --Orange500:hsl(25, 97%, 53%);
+    --White: hsl(0, 100%, 100%);
+    --Grey-500: hsl(217, 12%, 63%);
+    --Grey-900: hsl(213, 19%, 18%);
+    --Grey-950: hsl(216, 12%, 8%);
+    --Grey-claro: hsla(215, 9%, 36%, 0.589);
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: var(--Grey-950);
+    font-family: "Overpass", sans-serif;
+    font-size: 15px;
+    color: var(--White);
+}
+
+.rating-state, .thankyou-state{
+    width: 328px;
+    height: 362px;
+    background-color: var(--Grey-900);
+    margin: 190px auto 78px; 
+    border-radius: 14px; 
+    padding: 26px;
+
+}
+
+.rating-state__icon-container, .rating-state__number-container__number{
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: var(--Grey-claro);
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    color: var(--Grey-500);
+    font-size: .7em;
+    border: none;
+    
+}
+.rating-state__title, .thankyou-state__title{
+    margin-bottom: 20px;
+    font-size: 1.7em;
+}
+.rating-state__paragraph, .thankyou-state__gratitude{
+    color: var(--Grey-500);
+    font-size: .9em;
+    margin-bottom:20px;
+}
+.rating-state__number-container{
+    display: flex;
+    justify-content: space-between;
+}
+.rating-state__number-container__number:hover{
+    background-color: var(--White);
+    color: var(--Grey-950);
+    cursor: pointer;
+}
+.rating-state__number-container__number:focus{
+    background-color: var(--Orange500);
+    color: var(--Grey-950);
+    cursor: pointer;
+}
+.rating-state__btn{
+    background-color: var(--Orange500);
+    width: 100%;
+    height: 46px;
+    border-radius: 45px;
+    border: none;
+    text-transform: uppercase;
+    font-size: .7em;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+.rating-state__btn:hover{
+    background-color: var(--White);
+    cursor: pointer;
+}
+/*----------------------------------*/
+/*2da tarjeta*/
+.thankyou-state{
+    display: none;
+    flex-direction: column;
+    align-items: center;
+}
+.thankyou-state__image{
+    width: 148px;
+    margin-bottom: 25px;
+}
+.thankyou-state__rating-result{
+    background-color: var(--Grey-claro);
+    color: var(--Orange500);
+    margin-bottom: 35px;
+    width: 169px;
+    height: 36px;
+    font-size: .9em;
+    border-radius: 50px;
+    padding: 10px 12px;
+}
+.thankyou-state__title{
+    font-size: 1.5em;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+.thankyou-state__gratitude{
+    text-align: center;
+    line-height: 20px;
+}
+
+/*-------Desktop-------------------*/
+
+@media(min-width: 600px){
+    .rating-state, .thankyou-state{
+    width: 415px;
+    height: 415px;
+    background-color: var(--Grey-900);
+    margin: 190px auto 78px; 
+    border-radius: 18px; 
+    padding: 35px;
+
+}
+.rating-state__icon-container, .rating-state__number-container__number{
+    width: 50px;
+    height: 50px;
+    
+}
+.rating-state__title, .thankyou-state__title{
+    font-size: 1.9em;
+}
+.rating-state__paragraph, .thankyou-state__gratitude{
+    font-size: 1.05em;
+
+}
+.thankyou-state__rating-result{
+    font-size: 1.06em;
+    width: 197px;
+    padding: 8px auto;
+}
+
+}
